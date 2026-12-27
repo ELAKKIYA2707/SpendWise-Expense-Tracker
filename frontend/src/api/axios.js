@@ -24,8 +24,8 @@ api.interceptors.response.use(
       localStorage.removeItem("spendwise_token");
       localStorage.removeItem("spendwise_user");
 
-      if (!["/login", "/register"].includes(window.location.pathname)) {
-        window.location.href = "/login";
+      if (!window.location.pathname.endsWith("/login") && !window.location.pathname.endsWith("/register")) {
+        window.location.href = `${import.meta.env.BASE_URL}login`;
       }
     }
 
@@ -34,3 +34,4 @@ api.interceptors.response.use(
 );
 
 export default api;
+

@@ -1,4 +1,4 @@
-
+﻿
 import {
   createContext,
   useContext,
@@ -138,7 +138,7 @@ export function AuthProvider({ children }) {
     setUser(null);
 
     // Redirect to Landing page
-    window.location.href = "/";
+    window.location.href = import.meta.env.BASE_URL;
   };
 
   return (
@@ -162,3 +162,4 @@ export function AuthProvider({ children }) {
 export function useAuth() {
   return useContext(AuthContext);
 }
+
