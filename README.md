@@ -17,6 +17,32 @@ The application provides a secure and responsive interface for managing personal
 - **Profile Management:** Update personal profile details and change passwords.
 - **Responsive Design:** Access the application on desktop and mobile devices.
 
+## Application Screenshots
+
+### Landing Page
+![Landing Page](screenshots/Landing.png)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Expenses Management
+![Expenses](screenshots/expenses.png)
+
+### Income Management
+![Income](screenshots/income.png)
+
+### Budget Management
+![Budgets](screenshots/budgets.png)
+
+### Reports & Analysis
+![Reports](screenshots/reports%20%26%20analysis.png)
+
+### My Profile
+![My Profile](screenshots/My%20profile.png)
+
+### User Registration
+![Register](screenshots/register.png)
+
 ## Technologies Used
 
 ### Frontend
