@@ -45,7 +45,7 @@ The application provides a secure and responsive interface for managing personal
 
 ## Live Demo 
 
-(https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://elakkiya2707.github.io/SpendWise-Expense-Tracker/)
+https://elakkiya2707.github.io/SpendWise-Expense-Tracker/
 
 ## Technologies Used
 
