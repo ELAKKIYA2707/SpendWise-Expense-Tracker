@@ -36,6 +36,8 @@ jobs:
 
       - name: Build React application
         working-directory: frontend
+        env:
+          VITE_API_URL: https://spendwise-backend-rp7j.onrender.com/api
         run: npm run build
 
       - name: Upload build files
